@@ -1,0 +1,11 @@
+@import 'tailwindcss';
+@import 'tw-animate-css';
+@theme inline { --color-background: #f7f9fc; --color-foreground: #17243a; --color-card: #ffffff; --color-card-foreground: #17243a; --color-primary: #003eb5; --color-primary-foreground: #ffffff; --color-muted: #eef2f8; --color-muted-foreground: #52627a; --color-border: #dce3ed; --color-accent: #e8efff; --color-accent-foreground: #003eb5; --color-destructive: #c90001; --color-alert: #ff0001; --font-sans: var(--font-geist-sans); --radius: 0.8rem; }
+:root { color-scheme: light; }
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--color-background); color: var(--color-foreground); }
+button, input, textarea { font: inherit; }
+button { cursor: pointer; }
+button:disabled { cursor: not-allowed; opacity: .55; }
+button:focus-visible, input:focus-visible, textarea:focus-visible { outline: 3px solid var(--color-primary); outline-offset: 3px; }
+::selection { background: var(--color-accent); color: var(--color-accent-foreground); }
